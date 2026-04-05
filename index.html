@@ -150,6 +150,12 @@
       padding: 20px;
       text-align: center;
       width: 150px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .img-card:hover {
+      transform: scale(1.05);
+      background: rgba(255,255,255,0.2);
     }
     .img-card img {
       width: 80px;
@@ -219,12 +225,17 @@
       align-items: center;
       justify-content: center;
       padding: 20px;
+      cursor: pointer;
     }
     .card-img img {
       max-width: 100%;
       max-height: 100%;
       object-fit: contain;
       border-radius: 16px;
+      transition: 0.2s;
+    }
+    .card-img img:hover {
+      transform: scale(1.02);
     }
     .product-card h3 {
       font-size: 1.4rem;
@@ -234,7 +245,7 @@
       padding: 0 20px 20px;
       color: #4b5563;
     }
-    /* Gallery Section */
+    /* Gallery Grid */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -248,12 +259,63 @@
       box-shadow: 0 8px 20px rgba(0,0,0,0.08);
       text-align: center;
       padding: 20px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .gallery-item:hover {
+      transform: translateY(-5px);
     }
     .gallery-item img {
       width: 100%;
       height: 180px;
       object-fit: contain;
       border-radius: 16px;
+    }
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.95);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+    }
+    .lightbox.active {
+      display: flex;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      object-fit: contain;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 30px;
+      right: 40px;
+      font-size: 40px;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.2s;
+      z-index: 1001;
+      background: rgba(0,0,0,0.5);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-close:hover {
+      background: #ff4444;
+      transform: scale(1.1);
     }
     /* Nitrogen Info */
     .nitro-info {
@@ -347,6 +409,7 @@
     @media (max-width: 768px) {
       .hero-text h2 { font-size: 2rem; }
       .nav-flex { flex-direction: column; }
+      .lightbox-close { top: 20px; right: 20px; font-size: 30px; width: 40px; height: 40px; }
     }
     .pill-badge {
       background: #e1f5ed;
@@ -391,9 +454,9 @@
       </a>
     </div>
     <div class="hero-image">
-      <div class="img-card"><img src="https://i.postimg.cc/GB5tpyCb/Whats-App-Image-2026-03-29-at-12-12-29-AM.jpg" alt="Tyre Changer"><p>Tyre Changer</p></div>
-      <div class="img-card"><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" alt="Nitrogen"><p>Nitrogen</p></div>
-      <div class="img-card"><img src="https://i.postimg.cc/67mqQvXw/Whats-App-Image-2026-03-29-at-12-12-29-AM-(1).jpg" alt="Truck Tyre"><p>Truck/Bus</p></div>
+      <div class="img-card" onclick="openLightbox('https://i.postimg.cc/GB5tpyCb/Whats-App-Image-2026-03-29-at-12-12-29-AM.jpg')"><img src="https://i.postimg.cc/GB5tpyCb/Whats-App-Image-2026-03-29-at-12-12-29-AM.jpg" alt="Tyre Changer"><p>Tyre Changer</p></div>
+      <div class="img-card" onclick="openLightbox('https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg')"><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" alt="Nitrogen"><p>Nitrogen</p></div>
+      <div class="img-card" onclick="openLightbox('https://i.postimg.cc/67mqQvXw/Whats-App-Image-2026-03-29-at-12-12-29-AM-(1).jpg')"><img src="https://i.postimg.cc/67mqQvXw/Whats-App-Image-2026-03-29-at-12-12-29-AM-(1).jpg" alt="Truck Tyre"><p>Truck/Bus</p></div>
     </div>
   </div>
 </section>
@@ -408,18 +471,23 @@
   </div>
 </div>
 
-<!-- Products Section -->
+<!-- Products Section with Correct Image Mapping -->
 <div class="container" id="products">
   <div style="margin-top: 64px;">
     <div class="section-title">⚙️ Our Premium Equipment</div>
   </div>
   <div class="products-grid">
-    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/GB5tpyCb/Whats-App-Image-2026-03-29-at-12-12-29-AM.jpg" alt="Tyre Changer"></div><h3>TYRE CHANGER MACHINES</h3><p>Automatic & semi-auto tyre changers for cars, SUVs & light trucks. Precision engineering.</p></div>
-    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/67mqQvXw/Whats-App-Image-2026-03-29-at-12-12-29-AM-(1).jpg" alt="Truck Tyre Changer"></div><h3>TRUCK / BUS TYRE CHANGERS</h3><p>Heavy duty hydraulic changers for commercial fleets and buses.</p></div>
-    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" alt="Nitrogen Machine"></div><h3>NITROGEN MACHINE</h3><p>Pure nitrogen generator – improves tyre life & fuel efficiency.</p></div>
-    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/2qKy5ZDY/Whats-App-Image-2026-03-29-at-12-12-28-AM-(1).jpg" alt="Indian Tyre Changer"></div><h3>INDIAN TYRE CHANGER</h3><p>Designed for Indian road conditions, affordable & durable.</p></div>
-    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/hJ5vGdBB/Whats-App-Image-2026-03-29-at-12-12-28-AM.jpg" alt="Tyre Press"></div><h3>TYRE PRESS MACHINES</h3><p>Hydraulic tyre press for bead breaking & heavy pressing.</p></div>
-    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/jwn5nSxq/Whats-App-Image-2026-03-29-at-12-13-04-AM-(2).jpg" alt="Mag Wheel Repair"></div><h3>MAG WHEEL OUT REPAIR</h3><p>Alloy wheel straightening, crack repair & finishing.</p></div>
+    <div class="product-card"><div class="card-img" onclick="openLightbox('https://i.postimg.cc/GB5tpyCb/Whats-App-Image-2026-03-29-at-12-12-29-AM.jpg')"><img src="https://i.postimg.cc/GB5tpyCb/Whats-App-Image-2026-03-29-at-12-12-29-AM.jpg" alt="Tyre Changer Machine"></div><h3>TYRE CHANGER MACHINES</h3><p>Automatic & semi-auto tyre changers for cars, SUVs & light trucks. Precision engineering with bead breaker system.</p></div>
+    
+    <div class="product-card"><div class="card-img" onclick="openLightbox('https://i.postimg.cc/67mqQvXw/Whats-App-Image-2026-03-29-at-12-12-29-AM-(1).jpg')"><img src="https://i.postimg.cc/67mqQvXw/Whats-App-Image-2026-03-29-at-12-12-29-AM-(1).jpg" alt="Truck Bus Tyre Changer"></div><h3>TRUCK / BUS TYRE CHANGERS</h3><p>Heavy duty hydraulic changers for commercial fleets, buses, and trucks. Industrial grade reliability.</p></div>
+    
+    <div class="product-card"><div class="card-img" onclick="openLightbox('https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg')"><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" alt="Nitrogen Machine"></div><h3>NITROGEN MACHINE</h3><p>Pure nitrogen generator – improves tyre life, fuel efficiency & maintains stable pressure.</p></div>
+    
+    <div class="product-card"><div class="card-img" onclick="openLightbox('https://i.postimg.cc/2qKy5ZDY/Whats-App-Image-2026-03-29-at-12-12-28-AM-(1).jpg')"><img src="https://i.postimg.cc/2qKy5ZDY/Whats-App-Image-2026-03-29-at-12-12-28-AM-(1).jpg" alt="Indian Tyre Changer"></div><h3>INDIAN TYRE CHANGER</h3><p>Designed for Indian road conditions, affordable, durable, and easy to operate.</p></div>
+    
+    <div class="product-card"><div class="card-img" onclick="openLightbox('https://i.postimg.cc/hJ5vGdBB/Whats-App-Image-2026-03-29-at-12-12-28-AM.jpg')"><img src="https://i.postimg.cc/hJ5vGdBB/Whats-App-Image-2026-03-29-at-12-12-28-AM.jpg" alt="Tyre Press Machine"></div><h3>TYRE PRESS MACHINES</h3><p>Hydraulic tyre press for bead breaking, tyre mounting & heavy pressing operations.</p></div>
+    
+    <div class="product-card"><div class="card-img" onclick="openLightbox('https://i.postimg.cc/jwn5nSxq/Whats-App-Image-2026-03-29-at-12-13-04-AM-(2).jpg')"><img src="https://i.postimg.cc/jwn5nSxq/Whats-App-Image-2026-03-29-at-12-13-04-AM-(2).jpg" alt="Mag Wheel Repair"></div><h3>MAG WHEEL OUT REPAIR</h3><p>Alloy wheel straightening, crack repair, runout correction & professional finishing.</p></div>
   </div>
 </div>
 
@@ -427,25 +495,25 @@
 <div class="container" id="gallery">
   <div class="section-title">📸 Our Products Gallery</div>
   <div class="gallery-grid">
-    <div class="gallery-item"><img src="https://i.postimg.cc/McFHGQS8/Whats-App-Image-2026-03-29-at-12-12-27-AM.jpg" alt="Product 1"><p>Equipment Showcase</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/PLRJqwkF/Whats-App-Image-2026-03-29-at-12-12-27-AM-(1).jpg" alt="Product 2"><p>Workshop Tools</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/wtGMBmp6/Whats-App-Image-2026-03-29-at-12-12-30-AM.jpg" alt="Product 3"><p>Professional Equipment</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/ph5T5LWM/Whats-App-Image-2026-03-29-at-12-12-31-AM.jpg" alt="Product 4"><p>Garage Solutions</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/r0RmRwVk/Whats-App-Image-2026-03-29-at-12-12-31-AM-(1).jpg" alt="Product 5"><p>Heavy Duty Tools</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/gXLJL2zm/Whats-App-Image-2026-03-29-at-12-12-32-AM.jpg" alt="Product 6"><p>Precision Tools</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/G8T2TmLR/Whats-App-Image-2026-03-29-at-12-12-32-AM-(1).jpg" alt="Product 7"><p>Quality Assurance</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/YGL9LCrk/Whats-App-Image-2026-03-29-at-12-12-32-AM-(2).jpg" alt="Product 8"><p>Industrial Grade</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/bDSJSwyy/Whats-App-Image-2026-03-29-at-12-13-03-AM.jpg" alt="Product 9"><p>Workshop Setup</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/7GJ6JZHq/Whats-App-Image-2026-03-29-at-12-13-03-AM-(1).jpg" alt="Product 10"><p>Service Support</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/LYgXg896/Whats-App-Image-2026-03-29-at-12-13-04-AM-(1).jpg" alt="Product 11"><p>Tyre Care</p></div>
-    <div class="gallery-item"><img src="https://i.postimg.cc/47HdHxfn/Whats-App-Image-2026-03-29-at-12-13-05-AM.jpg" alt="Product 12"><p>Brand Partners</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/McFHGQS8/Whats-App-Image-2026-03-29-at-12-12-27-AM.jpg')"><img src="https://i.postimg.cc/McFHGQS8/Whats-App-Image-2026-03-29-at-12-12-27-AM.jpg" alt="Equipment 1"><p>Garage Equipment Showcase</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/PLRJqwkF/Whats-App-Image-2026-03-29-at-12-12-27-AM-(1).jpg')"><img src="https://i.postimg.cc/PLRJqwkF/Whats-App-Image-2026-03-29-at-12-12-27-AM-(1).jpg" alt="Equipment 2"><p>Professional Workshop Tools</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/wtGMBmp6/Whats-App-Image-2026-03-29-at-12-12-30-AM.jpg')"><img src="https://i.postimg.cc/wtGMBmp6/Whats-App-Image-2026-03-29-at-12-12-30-AM.jpg" alt="Equipment 3"><p>Hydraulic Equipment</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/ph5T5LWM/Whats-App-Image-2026-03-29-at-12-12-31-AM.jpg')"><img src="https://i.postimg.cc/ph5T5LWM/Whats-App-Image-2026-03-29-at-12-12-31-AM.jpg" alt="Equipment 4"><p>Complete Garage Solutions</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/r0RmRwVk/Whats-App-Image-2026-03-29-at-12-12-31-AM-(1).jpg')"><img src="https://i.postimg.cc/r0RmRwVk/Whats-App-Image-2026-03-29-at-12-12-31-AM-(1).jpg" alt="Equipment 5"><p>Heavy Duty Machinery</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/gXLJL2zm/Whats-App-Image-2026-03-29-at-12-12-32-AM.jpg')"><img src="https://i.postimg.cc/gXLJL2zm/Whats-App-Image-2026-03-29-at-12-12-32-AM.jpg" alt="Equipment 6"><p>Precision Tools Range</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/G8T2TmLR/Whats-App-Image-2026-03-29-at-12-12-32-AM-(1).jpg')"><img src="https://i.postimg.cc/G8T2TmLR/Whats-App-Image-2026-03-29-at-12-12-32-AM-(1).jpg" alt="Equipment 7"><p>Quality Testing</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/YGL9LCrk/Whats-App-Image-2026-03-29-at-12-12-32-AM-(2).jpg')"><img src="https://i.postimg.cc/YGL9LCrk/Whats-App-Image-2026-03-29-at-12-12-32-AM-(2).jpg" alt="Equipment 8"><p>Industrial Grade Tools</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/bDSJSwyy/Whats-App-Image-2026-03-29-at-12-13-03-AM.jpg')"><img src="https://i.postimg.cc/bDSJSwyy/Whats-App-Image-2026-03-29-at-12-13-03-AM.jpg" alt="Equipment 9"><p>Workshop Setup</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/7GJ6JZHq/Whats-App-Image-2026-03-29-at-12-13-03-AM-(1).jpg')"><img src="https://i.postimg.cc/7GJ6JZHq/Whats-App-Image-2026-03-29-at-12-13-03-AM-(1).jpg" alt="Equipment 10"><p>Service Support Team</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/LYgXg896/Whats-App-Image-2026-03-29-at-12-13-04-AM-(1).jpg')"><img src="https://i.postimg.cc/LYgXg896/Whats-App-Image-2026-03-29-at-12-13-04-AM-(1).jpg" alt="Equipment 11"><p>Tyre Care Products</p></div>
+    <div class="gallery-item" onclick="openLightbox('https://i.postimg.cc/47HdHxfn/Whats-App-Image-2026-03-29-at-12-13-05-AM.jpg')"><img src="https://i.postimg.cc/47HdHxfn/Whats-App-Image-2026-03-29-at-12-13-05-AM.jpg" alt="Equipment 12"><p>Brand Partnerships</p></div>
   </div>
 </div>
 
 <!-- Nitrogen Benefits -->
 <div class="container">
   <div class="nitro-info">
-    <div><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" style="width: 80px; height: 80px; object-fit: contain; border-radius: 16px;" alt="Nitrogen"></div>
+    <div onclick="openLightbox('https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg')"><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" style="width: 80px; height: 80px; object-fit: contain; border-radius: 16px; cursor: pointer;" alt="Nitrogen"></div>
     <div style="flex:1">
       <h3 style="font-size: 1.7rem;">नायट्रोजन गॅस फायदे | Nitrogen Benefits</h3>
       <p style="margin-top: 8px;"><strong>नायट्रोजन गॅस</strong> टायरमध्ये भरल्याने टायरचा घसारा कमी होतो, टायरचे तापमान नियंत्रित राहते आणि इंधन बचत होते. ✅ नायट्रोजन हा कोरडा व स्थिर वायू आहे, त्यामुळे टायरचा दबाव बराच काळ टिकतो.</p>
@@ -502,9 +570,39 @@
   </div>
 </footer>
 
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+  <img id="lightbox-img" src="" alt="Full size image">
+</div>
+
 <!-- Floating WhatsApp -->
 <a href="https://wa.me/919130454266?text=I%20saw%20your%20website%20-%20need%20best%20price%20for%20tyre%20changer" class="whatsapp-float" target="_blank">
   <i class="fab fa-whatsapp"></i>
 </a>
+
+<script>
+  // Lightbox functionality
+  function openLightbox(imageUrl) {
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    lightboxImg.src = imageUrl;
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  
+  function closeLightbox() {
+    const lightbox = document.getElementById('lightbox');
+    lightbox.classList.remove('active');
+    document.body.style.overflow = 'auto';
+  }
+  
+  // Close on Escape key
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      closeLightbox();
+    }
+  });
+</script>
 </body>
 </html>
