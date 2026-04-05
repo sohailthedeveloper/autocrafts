@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Auto Crafts Equipments | Tyre Changers & Garage Solutions</title>
-  <!-- Google Fonts + Font Awesome 6 -->
+  <title>Universal Tyres | Best Tyre Care & Garage Equipment</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
@@ -13,42 +12,39 @@
       padding: 0;
       box-sizing: border-box;
     }
-
     body {
       font-family: 'Inter', sans-serif;
-      background: #f9fafc;
-      color: #111827;
+      background: #f0f4f8;
+      color: #1a1f2e;
       scroll-behavior: smooth;
     }
-
     .container {
       max-width: 1280px;
       margin: 0 auto;
       padding: 0 24px;
     }
-
     /* Navbar */
     .navbar {
       background: #0a2c25;
       color: white;
-      padding: 16px 0;
+      padding: 18px 0;
       position: sticky;
       top: 0;
       z-index: 100;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
     }
     .nav-flex {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 20px;
     }
     .logo h1 {
-      font-size: 1.9rem;
-      letter-spacing: -0.5px;
+      font-size: 2rem;
       font-weight: 800;
-      background: linear-gradient(135deg, #FFF 0%, #c0f2e4 100%);
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #fff, #b8f2e2);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -56,11 +52,10 @@
     .logo p {
       font-size: 0.7rem;
       opacity: 0.85;
-      letter-spacing: 1px;
     }
     .nav-links {
       display: flex;
-      gap: 28px;
+      gap: 32px;
       flex-wrap: wrap;
     }
     .nav-links a {
@@ -74,22 +69,23 @@
     }
     .wa-header {
       background: #25D366;
-      padding: 8px 20px;
+      padding: 8px 22px;
       border-radius: 40px;
       display: flex;
       align-items: center;
       gap: 8px;
       font-weight: 600;
+      text-decoration: none;
+      color: #1e2a2a;
       transition: 0.2s;
     }
     .wa-header:hover {
       background: #20b359;
       transform: scale(1.02);
     }
-
     /* Hero */
     .hero {
-      background: linear-gradient(115deg, #0c342d 0%, #1a5548 100%);
+      background: linear-gradient(135deg, #0e382f 0%, #1c5a4b 100%);
       color: white;
       padding: 70px 0 80px;
     }
@@ -104,7 +100,7 @@
       flex: 1;
     }
     .hero-text h2 {
-      font-size: 2.9rem;
+      font-size: 3rem;
       font-weight: 800;
       line-height: 1.2;
       margin-bottom: 20px;
@@ -115,7 +111,7 @@
       margin-bottom: 28px;
     }
     .hero-badge {
-      background: rgba(255, 255, 255, 0.15);
+      background: rgba(255,255,255,0.15);
       display: inline-block;
       padding: 6px 18px;
       border-radius: 40px;
@@ -133,47 +129,55 @@
       align-items: center;
       gap: 12px;
       font-size: 1rem;
-      box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+      box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+      transition: 0.2s;
+    }
+    .btn-wa:hover {
+      background: #20b359;
+      transform: scale(1.02);
     }
     .hero-image {
       flex: 1;
       display: flex;
       justify-content: center;
-      gap: 24px;
+      gap: 20px;
       flex-wrap: wrap;
     }
-    .img-preview {
-      background: rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(6px);
-      border-radius: 32px;
+    .img-card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(8px);
+      border-radius: 28px;
       padding: 20px;
       text-align: center;
-      width: 160px;
+      width: 150px;
     }
-    .img-preview i {
-      font-size: 64px;
-      color: #fbbf24;
+    .img-card img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+      border-radius: 12px;
     }
+    /* Trust Brands */
     .brand-strip {
       background: white;
-      padding: 20px 0;
+      padding: 24px 0;
       text-align: center;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.03);
     }
     .brands {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 24px;
+      gap: 28px;
       font-weight: 700;
     }
     .brands span {
       background: #eef2f0;
-      padding: 6px 18px;
+      padding: 8px 22px;
       border-radius: 40px;
+      font-size: 0.9rem;
     }
-
-    /* section titles */
+    /* Section */
     .section-title {
       text-align: center;
       font-size: 2.2rem;
@@ -190,74 +194,78 @@
       margin: 14px auto 0;
       border-radius: 4px;
     }
-
-    /* product cards with images */
+    /* Products Grid */
     .products-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 32px;
-      margin: 40px 0 40px;
+      margin: 40px 0;
     }
     .product-card {
       background: white;
       border-radius: 32px;
       overflow: hidden;
-      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
-      transition: all 0.25s ease;
-      border: 1px solid #eef2f0;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+      transition: 0.25s;
+      cursor: pointer;
     }
     .product-card:hover {
       transform: translateY(-8px);
-      box-shadow: 0 25px 30px -12px rgba(0, 0, 0, 0.15);
     }
     .card-img {
-      height: 180px;
-      background: #eef6f3;
+      height: 220px;
+      background: linear-gradient(145deg, #f5f9f8, #e8f0ed);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 3.6rem;
-      color: #1f6e5c;
+      padding: 20px;
+    }
+    .card-img img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 16px;
     }
     .product-card h3 {
-      font-size: 1.45rem;
+      font-size: 1.4rem;
       margin: 20px 20px 8px;
     }
     .product-card p {
       padding: 0 20px 20px;
       color: #4b5563;
     }
-
-    .special-equip {
-      background: #ffffff;
-      border-radius: 36px;
+    /* Gallery Section */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
       margin: 40px 0;
-      padding: 30px;
-      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
-      border-left: 6px solid #f59e0b;
     }
-    .flex-special {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 28px;
-      align-items: center;
-      justify-content: space-between;
+    .gallery-item {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      text-align: center;
+      padding: 20px;
     }
-    .special-text h3 {
-      font-size: 1.7rem;
-      font-weight: 700;
+    .gallery-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      border-radius: 16px;
     }
+    /* Nitrogen Info */
     .nitro-info {
       background: #eefaf5;
-      border-radius: 28px;
-      padding: 20px;
-      margin: 40px 0;
+      border-radius: 32px;
+      padding: 28px;
+      margin: 48px 0;
       display: flex;
       flex-wrap: wrap;
-      gap: 20px;
+      gap: 24px;
       align-items: center;
     }
-
     .home-service {
       background: #fef7e0;
       border-radius: 32px;
@@ -268,7 +276,6 @@
       align-items: center;
       margin: 32px 0;
     }
-
     .contact-section {
       background: #0a2c25;
       color: white;
@@ -281,9 +288,6 @@
       flex-wrap: wrap;
       gap: 48px;
       justify-content: space-between;
-    }
-    .contact-info {
-      flex: 1.2;
     }
     .contact-detail-item {
       display: flex;
@@ -307,6 +311,10 @@
       font-weight: bold;
       color: #1e2a2a;
       margin-top: 20px;
+      transition: 0.2s;
+    }
+    .wa-btn-large:hover {
+      background: #20b359;
     }
     footer {
       background: #041f1b;
@@ -326,17 +334,17 @@
       align-items: center;
       justify-content: center;
       font-size: 34px;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
       z-index: 999;
-      transition: 0.2s;
       text-decoration: none;
       color: white;
+      transition: 0.2s;
     }
     .whatsapp-float:hover {
       background: #20b359;
-      transform: scale(1.07);
+      transform: scale(1.08);
     }
-    @media (max-width: 780px) {
+    @media (max-width: 768px) {
       .hero-text h2 { font-size: 2rem; }
       .nav-flex { flex-direction: column; }
     }
@@ -346,51 +354,46 @@
       border-radius: 40px;
       padding: 6px 16px;
       font-weight: 600;
-    }
-    .img-icon-preview {
-      background: #d9f0ea;
-      border-radius: 24px;
-      padding: 8px 16px;
-      text-align: center;
+      display: inline-block;
     }
   </style>
 </head>
 <body>
 
-<!-- Navigation -->
+<!-- Navbar -->
 <div class="navbar">
   <div class="container nav-flex">
     <div class="logo">
-      <h1>AUTO CRAFTS</h1>
-      <p>EQUIPMENTS • GARAGE SPECIALIST</p>
+      <h1>UNIVERSAL TYRES</h1>
+      <p>TYRE CARE & GARAGE EQUIPMENTS</p>
     </div>
     <div class="nav-links">
       <a href="#">Home</a>
       <a href="#products">Products</a>
-      <a href="#nitrogen">Nitrogen+</a>
+      <a href="#gallery">Gallery</a>
       <a href="#contact">Contact</a>
     </div>
-    <a href="https://wa.me/919850147515?text=Hello%20Auto%20Crafts%2C%20I%20need%20details%20about%20tyre%20changer%20and%20nitrogen%20machine." target="_blank" class="wa-header">
-      <i class="fab fa-whatsapp"></i> WhatsApp Now
+    <a href="https://wa.me/919130454266?text=Hello%20Universal%20Tyres%2C%20I%20need%20details%20about%20tyre%20changer%20machines" target="_blank" class="wa-header">
+      <i class="fab fa-whatsapp"></i> WhatsApp
     </a>
   </div>
 </div>
 
-<!-- Hero Section with image placeholders -->
+<!-- Hero -->
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-text">
-      <div class="hero-badge"><i class="fas fa-industry"></i> Manufacturer since 2005 | Tyre Care Experts</div>
-      <h2>Heavy-Duty Tyre Changers & Nitrogen Machines</h2>
-      <p>Trusted by MRF, Bridgestone, Michelin & 500+ garages. Get precision equipment + home service available.</p>
-      <a href="https://wa.me/919850147515?text=I%20need%20a%20quote%20for%20Tyre%20Changer%20and%20other%20garage%20tools" target="_blank" class="btn-wa">
-        <i class="fab fa-whatsapp fa-lg"></i> Chat on WhatsApp
+      <div class="hero-badge"><i class="fas fa-star"></i> Since 2005 | Authorized Dealer</div>
+      <h2>Best Tyre Care & Garage Solutions</h2>
+      <p>Tyre Changers | Nitrogen Machines | Wheel Alignment | Home Service Available</p>
+      <a href="https://wa.me/919130454266?text=I%20need%20a%20quote%20for%20tyre%20changer%20and%20nitrogen%20machine" target="_blank" class="btn-wa">
+        <i class="fab fa-whatsapp fa-lg"></i> Get Quote on WhatsApp
       </a>
     </div>
     <div class="hero-image">
-      <div class="img-preview"><i class="fas fa-exchange-alt"></i><p style="margin-top: 12px;">Tyre Changer</p></div>
-      <div class="img-preview"><i class="fas fa-wind"></i><p>Nitrogen Machine</p></div>
-      <div class="img-preview"><i class="fas fa-truck"></i><p>Bus/Truck Tyre Changer</p></div>
+      <div class="img-card"><img src="https://i.postimg.cc/GB5tpyCb/Whats-App-Image-2026-03-29-at-12-12-29-AM.jpg" alt="Tyre Changer"><p>Tyre Changer</p></div>
+      <div class="img-card"><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" alt="Nitrogen"><p>Nitrogen</p></div>
+      <div class="img-card"><img src="https://i.postimg.cc/67mqQvXw/Whats-App-Image-2026-03-29-at-12-12-29-AM-(1).jpg" alt="Truck Tyre"><p>Truck/Bus</p></div>
     </div>
   </div>
 </section>
@@ -405,117 +408,102 @@
   </div>
 </div>
 
-<!-- PRODUCTS Section with Visual Icons (Pictures) -->
+<!-- Products Section -->
 <div class="container" id="products">
   <div style="margin-top: 64px;">
-    <div class="section-title">⚙️ Our Premium Garage Equipment</div>
+    <div class="section-title">⚙️ Our Premium Equipment</div>
   </div>
   <div class="products-grid">
-    <div class="product-card"><div class="card-img"><i class="fas fa-tools fa-3x"></i></div><h3>TYRE CHANGER MACHINES</h3><p>Car & SUV tyre changers, automatic & semi-auto, bead breaker system.</p></div>
-    <div class="product-card"><div class="card-img"><i class="fas fa-bus fa-3x"></i></div><h3>TRUCK / BUS TYRE CHANGERS</h3><p>Heavy duty hydraulic, commercial fleet solution, robust built.</p></div>
-    <div class="product-card"><div class="card-img"><i class="fas fa-fill-drip fa-3x"></i></div><h3>NITROGEN MACHINE</h3><p>Pure nitrogen generator for tyres – improved mileage & safety.</p></div>
-    <div class="product-card"><div class="card-img"><i class="fas fa-flag-checkered fa-3x"></i></div><h3>INDIAN TYRE CHANGER</h3><p>Designed for Indian road conditions, affordable & reliable.</p></div>
-    <div class="product-card"><div class="card-img"><i class="fas fa-compress-alt fa-3x"></i></div><h3>TYRE PRESS MACHINES</h3><p>Hydraulic tyre press, bead seating & heavy pressing.</p></div>
-    <div class="product-card"><div class="card-img"><i class="fas fa-magic fa-3x"></i></div><h3>MAG WHEEL OUT REPAIR MACHINE</h3><p>Alloy wheel straightening, crack repair & finishing.</p></div>
+    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/GB5tpyCb/Whats-App-Image-2026-03-29-at-12-12-29-AM.jpg" alt="Tyre Changer"></div><h3>TYRE CHANGER MACHINES</h3><p>Automatic & semi-auto tyre changers for cars, SUVs & light trucks. Precision engineering.</p></div>
+    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/67mqQvXw/Whats-App-Image-2026-03-29-at-12-12-29-AM-(1).jpg" alt="Truck Tyre Changer"></div><h3>TRUCK / BUS TYRE CHANGERS</h3><p>Heavy duty hydraulic changers for commercial fleets and buses.</p></div>
+    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" alt="Nitrogen Machine"></div><h3>NITROGEN MACHINE</h3><p>Pure nitrogen generator – improves tyre life & fuel efficiency.</p></div>
+    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/2qKy5ZDY/Whats-App-Image-2026-03-29-at-12-12-28-AM-(1).jpg" alt="Indian Tyre Changer"></div><h3>INDIAN TYRE CHANGER</h3><p>Designed for Indian road conditions, affordable & durable.</p></div>
+    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/hJ5vGdBB/Whats-App-Image-2026-03-29-at-12-12-28-AM.jpg" alt="Tyre Press"></div><h3>TYRE PRESS MACHINES</h3><p>Hydraulic tyre press for bead breaking & heavy pressing.</p></div>
+    <div class="product-card"><div class="card-img"><img src="https://i.postimg.cc/jwn5nSxq/Whats-App-Image-2026-03-29-at-12-13-04-AM-(2).jpg" alt="Mag Wheel Repair"></div><h3>MAG WHEEL OUT REPAIR</h3><p>Alloy wheel straightening, crack repair & finishing.</p></div>
   </div>
 </div>
 
-<!-- NITROGEN GAS BENEFITS + Marathi Information (as per image) -->
-<div class="container" id="nitrogen">
+<!-- Full Gallery Section -->
+<div class="container" id="gallery">
+  <div class="section-title">📸 Our Products Gallery</div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="https://i.postimg.cc/McFHGQS8/Whats-App-Image-2026-03-29-at-12-12-27-AM.jpg" alt="Product 1"><p>Equipment Showcase</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/PLRJqwkF/Whats-App-Image-2026-03-29-at-12-12-27-AM-(1).jpg" alt="Product 2"><p>Workshop Tools</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/wtGMBmp6/Whats-App-Image-2026-03-29-at-12-12-30-AM.jpg" alt="Product 3"><p>Professional Equipment</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/ph5T5LWM/Whats-App-Image-2026-03-29-at-12-12-31-AM.jpg" alt="Product 4"><p>Garage Solutions</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/r0RmRwVk/Whats-App-Image-2026-03-29-at-12-12-31-AM-(1).jpg" alt="Product 5"><p>Heavy Duty Tools</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/gXLJL2zm/Whats-App-Image-2026-03-29-at-12-12-32-AM.jpg" alt="Product 6"><p>Precision Tools</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/G8T2TmLR/Whats-App-Image-2026-03-29-at-12-12-32-AM-(1).jpg" alt="Product 7"><p>Quality Assurance</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/YGL9LCrk/Whats-App-Image-2026-03-29-at-12-12-32-AM-(2).jpg" alt="Product 8"><p>Industrial Grade</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/bDSJSwyy/Whats-App-Image-2026-03-29-at-12-13-03-AM.jpg" alt="Product 9"><p>Workshop Setup</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/7GJ6JZHq/Whats-App-Image-2026-03-29-at-12-13-03-AM-(1).jpg" alt="Product 10"><p>Service Support</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/LYgXg896/Whats-App-Image-2026-03-29-at-12-13-04-AM-(1).jpg" alt="Product 11"><p>Tyre Care</p></div>
+    <div class="gallery-item"><img src="https://i.postimg.cc/47HdHxfn/Whats-App-Image-2026-03-29-at-12-13-05-AM.jpg" alt="Product 12"><p>Brand Partners</p></div>
+  </div>
+</div>
+
+<!-- Nitrogen Benefits -->
+<div class="container">
   <div class="nitro-info">
-    <div><i class="fas fa-database fa-3x" style="color: #0f6b58;"></i></div>
+    <div><img src="https://i.postimg.cc/06BjNwsk/Whats-App-Image-2026-03-29-at-12-12-29-AM-(2).jpg" style="width: 80px; height: 80px; object-fit: contain; border-radius: 16px;" alt="Nitrogen"></div>
     <div style="flex:1">
       <h3 style="font-size: 1.7rem;">नायट्रोजन गॅस फायदे | Nitrogen Benefits</h3>
-      <p style="margin-top: 8px;"><strong>नायट्रोजन गॅस</strong> टायरमध्ये भरल्याने टायरचा घसारा कमी होतो, टायरचे तापमान नियंत्रित राहते आणि इंधन बचत होते. <br> ✅ नायट्रोजन हा कोरडा व स्थिर वायू आहे, त्यामुळे टायरचा दबाव बराच काळ टिकतो. <br> 🚛 Ideal for trucks, cars & two-wheelers – tyre life increases up to 30%.</p>
-      <div class="pill-badge" style="display: inline-block;">💨 Nitrogen Filling Available at our service</div>
+      <p style="margin-top: 8px;"><strong>नायट्रोजन गॅस</strong> टायरमध्ये भरल्याने टायरचा घसारा कमी होतो, टायरचे तापमान नियंत्रित राहते आणि इंधन बचत होते. ✅ नायट्रोजन हा कोरडा व स्थिर वायू आहे, त्यामुळे टायरचा दबाव बराच काळ टिकतो.</p>
+      <span class="pill-badge">💨 Nitrogen Filling Available</span>
     </div>
     <div><i class="fas fa-car-side fa-3x" style="color:#f59e0b;"></i></div>
   </div>
 </div>
 
-<!-- OTHER EQUIPMENTS + Mag wheel / extra visuals -->
-<div class="container">
-  <div class="special-equip">
-    <div class="flex-special">
-      <div class="special-text">
-        <h3><i class="fas fa-microchip"></i> OTHER EQUIPMENTS & WORKSHOP SOLUTIONS</h3>
-        <p>Wheel balancers, bead breaker, hydraulic jacks, compressor units, two-post lifts, alignment machines, and complete garage setup. Pan India delivery & installation support.</p>
-        <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px;">
-          <span class="pill-badge"><i class="fas fa-check-circle"></i> HOME SERVICE AVAILABLE</span>
-          <span class="pill-badge"><i class="fas fa-wrench"></i> On-site repair</span>
-          <span class="pill-badge"><i class="fas fa-truck-fast"></i> Free Technical Consultation</span>
-        </div>
-      </div>
-      <div style="background: #eef2f0; border-radius: 28px; padding: 20px;">
-        <i class="fas fa-oil-can fa-3x"></i> <i class="fas fa-tachometer-alt fa-3x"></i>
-        <p style="margin-top: 8px;">SAE 100 R2 AT quality hoses</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- HOME SERVICE & Marathi text (Goodyear, all tyre care) -->
+<!-- Home Service -->
 <div class="container">
   <div class="home-service">
     <div><i class="fas fa-door-open fa-2x" style="color:#1f6e5c;"></i></div>
-    <div><strong><i class="fas fa-home"></i> HOME SERVICE AVAILABLE – गुडिहरॉल हाथ</strong><br> सर्व प्रकारचे दुचाकी व फोर व्हीलर टायर, स्पाइन अलाइनमेंट व बॅलेंसिंग. Free doorstep support for workshops & fleets.</div>
-    <div><i class="fas fa-mobile-alt"></i> Call for home service booking</div>
+    <div><strong><i class="fas fa-home"></i> HOME SERVICE AVAILABLE – गुडिहरॉल हाथ</strong><br> सर्व प्रकारचे दुचाकी व फोर व्हीलर टायर, स्पाइन अलाइनमेंट व बॅलेंसिंग</div>
+    <div><i class="fas fa-mobile-alt"></i> Call for home service</div>
   </div>
 </div>
 
-<!-- CONTACT SECTION WITH DIRECT WHATSAPP INTEGRATION -->
+<!-- Contact Section -->
 <section class="contact-section" id="contact">
   <div class="container contact-grid">
     <div class="contact-info">
-      <h3>📢 Get in Touch – Auto Crafts Equipments</h3>
-      <p>Manufacturer of Garage / Tyre Care Equipments | Since 2005</p>
-      <div class="contact-detail-item"><i class="fas fa-phone-alt"></i> <div><strong>+91 9850147515</strong><br>Sales & Technical</div></div>
-      <div class="contact-detail-item"><i class="fab fa-whatsapp"></i> <div><strong>+91 7385182514</strong><br>WhatsApp Support</div></div>
+      <h3>📞 Get in Touch – Universal Tyres</h3>
+      <p>Authorized Dealer of Garage & Tyre Care Equipments</p>
+      <div class="contact-detail-item"><i class="fas fa-phone-alt"></i> <div><strong>+91 91304 54266</strong><br>Sales & Support (Primary)</div></div>
+      <div class="contact-detail-item"><i class="fab fa-whatsapp"></i> <div><strong>+91 91304 54266</strong><br>WhatsApp (Direct Chat)</div></div>
+      <div class="contact-detail-item"><i class="fas fa-phone-alt"></i> <div><strong>+91 9850147515 , +91 7385182514</strong><br>Alternate Numbers</div></div>
       <div class="contact-detail-item"><i class="fas fa-envelope"></i> <div>autocraftsmktg@gmail.com</div></div>
-      <div class="contact-detail-item"><i class="fas fa-globe"></i> <div>www.indiamart.com/autocraftsequipments</div></div>
-      <div><strong>Proprietor:</strong> B. Susairaj / B. S. Raj (Personal care for every client)</div>
-      <a href="https://wa.me/919850147515?text=Hi%20Auto%20Crafts%2C%20I%20need%20details%20of%20Tyre%20Changer%20%26%20Nitrogen%20Machine%20with%20price%20list." target="_blank" class="wa-btn-large">
+      <a href="https://wa.me/919130454266?text=Hi%20Universal%20Tyres%2C%20I%20need%20details%20of%20tyre%20changer%20and%20prices" target="_blank" class="wa-btn-large">
         <i class="fab fa-whatsapp fa-lg"></i> Send Enquiry on WhatsApp
       </a>
     </div>
     <div class="map-adr">
       <i class="fas fa-map-marker-alt fa-2x"></i>
-      <h4 style="margin: 16px 0 8px;">Visit Our Facility</h4>
-      <p>Sr.No.38/1, Khedekar Industrial Estate, Narhe-Dhayari Road, Narhe, Pune - 411041, Maharashtra, India</p>
+      <h4 style="margin: 16px 0 8px;">Visit Our Office</h4>
+      <p>Sr.No.38/1, Khedekar Industrial Estate,<br> Narhe-Dhayari Road, Narhe,<br> Pune - 411041, Maharashtra</p>
       <hr style="margin: 20px 0; border-color: #3f6a5f;">
       <p><i class="far fa-clock"></i> Mon–Sat: 9:30 AM – 7:00 PM</p>
       <p><i class="fas fa-truck"></i> All India Shipping & Installation</p>
-      <p><i class="fas fa-certificate"></i> ISO Quality Standards</p>
     </div>
   </div>
 </section>
 
-<!-- Additional Gallery / Visual: Two Wheeler Alloy, Best Performance info from image -->
-<div class="container" style="margin: 48px auto;">
-  <div style="display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; background: #ffffff; border-radius: 48px; padding: 28px 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.02);">
-    <div class="img-icon-preview"><i class="fas fa-motorcycle fa-3x"></i><p><strong>TWO WHEELER ALLOY</strong><br>Best Performance</p></div>
-    <div class="img-icon-preview"><i class="fas fa-charging-station fa-3x"></i><p><strong>NITROGEN FILLING</strong><br>Stable Pressure</p></div>
-    <div class="img-icon-preview"><i class="fas fa-microphone-alt fa-3x"></i><p><strong>AUTO CRAFTS</strong><br>The Machineral Alcohol</p></div>
-    <div class="img-icon-preview"><i class="fas fa-dharmachakra fa-3x"></i><p>SAE 100 R2 AT <br>High Pressure Hoses</p></div>
-  </div>
-</div>
-
-<!-- Footer with all numbers and WhatsApp links -->
+<!-- Footer -->
 <footer>
   <div class="container">
-    <p><strong>AUTO CRAFTS EQUIPMENTS</strong> — Leading Manufacturer of Garage & Tyre Care Solutions</p>
-    <p style="margin: 12px 0;">📞 +91 9850147515 , +91 7385182514  |  📧 autocraftsmktg@gmail.com  |  www.indiamart.com/autocraftsequipments</p>
-    <p>📍 Sr.No.38/1, Khedekar Industrial Estate, Narhe-Dhayari Road, Narhe, Pune - 411041</p>
+    <p><strong>UNIVERSAL TYRES</strong> — Best Tyre Care & Garage Equipment Dealer</p>
+    <p style="margin: 12px 0;">📞 +91 91304 54266 , +91 9850147515  |  📧 autocraftsmktg@gmail.com</p>
+    <p>📍 Sr.No.38/1, Khedekar Industrial Estate, Narhe, Pune - 411041</p>
     <div style="margin: 18px 0;">
-      <a href="https://wa.me/919850147515?text=Hello%20I%20need%20technical%20info%20about%20tyre%20changer" target="_blank" style="color:#b0cec7; margin:0 10px; text-decoration:none;"><i class="fab fa-whatsapp"></i> WhatsApp 9850147515</a>
-      <a href="https://wa.me/917385182514?text=Hi%2C%20need%20tyre%20press%20machine%20details" target="_blank" style="color:#b0cec7; margin:0 10px; text-decoration:none;"><i class="fab fa-whatsapp"></i> WhatsApp 7385182514</a>
+      <a href="https://wa.me/919130454266?text=Hello%20I%20need%20technical%20info" target="_blank" style="color:#b0cec7; margin:0 10px; text-decoration:none;"><i class="fab fa-whatsapp"></i> WhatsApp 9130454266</a>
     </div>
-    <p>© 2025 Auto Crafts Equipments — Home Service Available in Pune & Nearby | Trusted by TVS, MRF, Bridgestone dealers</p>
+    <p>© 2025 Universal Tyres — Home Service Available | Trusted by TVS, MRF, Bridgestone, Michelin, Good Year</p>
   </div>
 </footer>
 
-<!-- Floating WhatsApp Button -->
-<a href="https://wa.me/919850147515?text=I%20saw%20your%20website%20with%20images%20-%20need%20best%20quote%20for%20tyre%20changer%20and%20nitrogen%20machine" class="whatsapp-float" target="_blank">
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/919130454266?text=I%20saw%20your%20website%20-%20need%20best%20price%20for%20tyre%20changer" class="whatsapp-float" target="_blank">
   <i class="fab fa-whatsapp"></i>
 </a>
 </body>
